@@ -26,7 +26,7 @@ With Fa Wang and Yiming Wang. Conditionally accepted the *Journal of Business & 
 - Outstanding Paper Award, National Academic Forum for Doctoral Students in Applied Economics, 2026.
 - We develop a regime-switching extension of Instrumented PCA to capture abrupt changes in risk exposures and prices of risk. The model is estimated using an EM algorithm and applied to U.S. equity returns.
 
-### Recovering Weak Factors in Latent Groups
+### Weak Factors on Latent Trees
 
 With Fa Wang and Yiming Wang. Work in progress.
 
