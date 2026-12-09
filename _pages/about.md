@@ -19,10 +19,11 @@ Financial econometrics; factor models; latent group structures; asset pricing.
 
 ### Regime Switching Conditional Factor Models
 
-With Fa Wang and Yiming Wang. Revised and resubmitted to the *Journal of Business & Economic Statistics*.
+With Fa Wang and Yiming Wang. Conditionally accepted the *Journal of Business & Economic Statistics*.
 
 - Presented at the 18th Annual Society for Financial Econometrics (SoFiE) Conference, 2026.
 - Outstanding Paper Award, National Academic Forum for Doctoral Students in Quantitative Economics, 2026.
+- Outstanding Paper Award, National Academic Forum for Doctoral Students in Applied Economics, 2026.
 - We develop a regime-switching extension of Instrumented PCA to capture abrupt changes in risk exposures and prices of risk. The model is estimated using an EM algorithm and applied to U.S. equity returns.
 
 ### Recovering Weak Factors in Latent Groups
